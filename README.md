@@ -68,7 +68,7 @@ When replacing the mesh, update the coordinate-based boundary selections in `mai
 The implementation uses the compressible neo-Hookean strain-energy density
 
 $$
-W = \frac{\mu}{2}(\operatorname{tr}\mathbf C-3)
+W = \frac{\mu}{2}(\text{tr}\mathbf C-3)
 -\mu\ln J+\frac{\lambda}{2}(\ln J)^2,
 $$
 
