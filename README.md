@@ -93,7 +93,7 @@ The linear polynomial projection gives a constant projected displacement gradien
 
 In the reviewed version, the stabilization coefficient is computed from the undeformed consistency stiffness and held fixed. This replaces the original displacement-dependent coefficient and makes the stabilization force and tangent consistent.
 
-The global displacement vector stores all horizontal components followed by all vertical components. The detailed formulation is available in [theory.tex](theory.tex).
+The global displacement vector stores all horizontal components followed by all vertical components. The detailed formulation is available in [theory.pdf](theory.pdf).
 
 ## Solution procedure
 
