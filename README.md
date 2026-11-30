@@ -14,6 +14,10 @@ The project combines first-order displacement-based VEM, a compressible neo-Hook
 - Prescribed displacements and reference edge tractions.
 - Sparse global assembly and polygonal mesh visualization.
 
+## Example results
+
+![Deformation computed using VEM](solution.png)
+
 ## Quick start
 
 Download the project, open MATLAB, and set the project folder as the current folder. Run
