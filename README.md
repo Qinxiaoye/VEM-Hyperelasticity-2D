@@ -154,11 +154,7 @@ Displayed nodal stresses are arithmetic averages of neighboring element stresses
 
 ## Requirements and verification status
 
-MATLAB is required. A minimum supported release has not been established.
-
-The reviewed source has been inspected, but MATLAB and GNU Octave execution were unavailable during the review. Numerical results and version compatibility remain unverified.
-
-The active implementation supports first-order plane-strain hyperelasticity. Changing `k` alone does not enable higher-order elements. The solver currently uses fixed load increments and displacement-update convergence. Line search, adaptive increments, and residual-based convergence are possible future extensions.
+MATLAB is required.
 
 
 
