@@ -156,13 +156,7 @@ The reviewed source has been inspected, but MATLAB and GNU Octave execution were
 
 The active implementation supports first-order plane-strain hyperelasticity. Changing `k` alone does not enable higher-order elements. The solver currently uses fixed load increments and displacement-update convergence. Line search, adaptive increments, and residual-based convergence are possible future extensions.
 
-## Theory document
 
-Compile the theory source using a LaTeX installation with `amsmath`, `amssymb`, and `geometry`.
-
-```sh
-pdflatex theory.tex
-```
 
 ## Author
 
