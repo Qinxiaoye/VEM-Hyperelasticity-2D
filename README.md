@@ -130,9 +130,7 @@ Convergence is measured by the displacement-update norm divided by `max(1,norm(U
 | `f9_open_l_9.m`, `f9_open_u_9.m` | Constitutive tensor products |
 | `showmesh.m` | Mesh visualization |
 | `showsolution.m` | Nodal scalar-field visualization |
-| `auxgeometry.m` | Geometry compatibility wrapper |
 | `theory.tex` | Mathematical formulation |
-| `REVIEW.md` | Review findings and changes |
 
 The archive also contains legacy routines `globalK.m` and `calculateStress.m` with missing dependencies and older interfaces. The supplied example uses `globalMes.m` and `elemK_GN.m` for assembly and stress evaluation.
 
